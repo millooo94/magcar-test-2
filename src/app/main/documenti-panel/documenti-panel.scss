@@ -1,0 +1,23 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.documenti-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.documenti-panel__section {
+  min-height: 140px;
+  width: 100%;
+
+  padding: 10px;
+
+  background: var(--surface);
+  border: 1px solid rgba(205, 214, 228, 0.98);
+  border-radius: 18px;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+}

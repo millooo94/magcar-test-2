@@ -1,0 +1,7 @@
+<div class="main-column">
+  <app-main-sticky-top
+    [activeTabId]="activeTabId"
+    (tabSelected)="setActiveTab($event)"
+  ></app-main-sticky-top>
+  <app-main-content [activeTabId]="activeTabId"> </app-main-content>
+</div>

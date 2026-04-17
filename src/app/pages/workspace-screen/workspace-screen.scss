@@ -1,0 +1,12 @@
+:host {
+  display: block;
+}
+
+.workspace-screen {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 16px;
+
+  width: 100%;
+}

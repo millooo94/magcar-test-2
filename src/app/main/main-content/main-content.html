@@ -1,0 +1,15 @@
+<div class="main-content">
+  @switch (activeTabId()) {
+    @case ('operativita') {
+      <app-operativita-panel></app-operativita-panel>
+    }
+
+    @case ('tecnica') {
+      <app-tecnica-panel></app-tecnica-panel>
+    }
+
+    @case ('documenti') {
+      <app-documenti-panel></app-documenti-panel>
+    }
+  }
+</div>

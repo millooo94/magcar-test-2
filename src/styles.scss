@@ -1,1 +1,128 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #f4f6fb;
+  --surface: #ffffff;
+  --surface-alt: #f8faff;
+  --line: #d9e0ec;
+  --line-strong: #c9d4e2;
+  --text: #182433;
+  --muted: #667489;
+  --brand: #1d4f91;
+  --brand-soft: #e8f0fb;
+  --accent: #0f766e;
+  --accent-soft: #e8f7f5;
+  --warning: #b7791f;
+  --warning-soft: #fff6e5;
+  --success: #26735b;
+  --success-soft: #eaf7f0;
+  --shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --sticky-top: 16px;
+  --dock-top: 20px;
+  --dock-left: 20px;
+  --dock-right: 20px;
+  --dock-collapsed-width: 214px;
+  --dock-expanded-width: 352px;
+  --page-left-pad: 8px;
+  --page-right-pad: 10px;
+  --dock-expanded-reserve: calc(var(--dock-left) + var(--dock-expanded-width) + 14px);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  cursor: pointer;
+  border: none;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    background-color 0.16s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible {
+  outline: none;
+  border-color: rgba(29, 79, 145, 0.52);
+  box-shadow: 0 0 0 4px rgba(29, 79, 145, 0.12);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8fafc 0%, var(--bg) 180px, var(--bg) 100%);
+  color: var(--text);
+  font-family: Aptos, 'Segoe UI Variable Text', 'Segoe UI', sans-serif;
+  line-height: 1.45;
+  overflow-x: clip;
+}
+
+.eyebrow,
+title,
+.version,
+.meta {
+  margin: 0;
+}
+
+.eyebrow {
+  color: var(--brand);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 1.6rem;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.version {
+  margin-top: 4px;
+  color: var(--brand);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.meta {
+  margin: 0;
+  color: var(--muted);
+}

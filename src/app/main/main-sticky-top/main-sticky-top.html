@@ -1,0 +1,7 @@
+<div class="main-sticky-top">
+  <app-main-top-menu></app-main-top-menu>
+  <app-main-content-header
+    [activeTabId]="activeTabId()"
+    (tabSelected)="handleTabSelected($event)"
+  ></app-main-content-header>
+</div>

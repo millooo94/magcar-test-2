@@ -1,0 +1,22 @@
+:host {
+  display: block;
+  width: 100%;
+}
+
+.sidebar-content {
+  width: 100%;
+  min-height: 400px;
+
+  padding: 10px;
+
+  background: var(--surface);
+  border: 1px solid rgba(205, 214, 228, 0.98);
+  border-radius: 18px;
+  box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+}
+
+.sidebar-content__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

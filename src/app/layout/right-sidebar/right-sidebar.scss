@@ -1,0 +1,14 @@
+:host {
+  display: block;
+  flex: 0 0 550px;
+  position: sticky;
+  top: 16px;
+}
+
+.right-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  width: 100%;
+}
